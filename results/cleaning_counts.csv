@@ -1,0 +1,5 @@
+step,comments
+collected inside the window,32489
+after removing duplicate post_id,32063
+after removing emoji-only / empty text,31858
+after removing duplicate texts,30883

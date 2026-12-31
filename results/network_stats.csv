@@ -1,0 +1,11 @@
+,value
+nodes (accounts),6380
+edges (who replied to whom),7973
+replies (sum of weights),8637
+self-replies removed,240
+density,0.000196
+reciprocity,0.127
+weakly connected components,370
+largest weak component,"5,407 nodes (85%)"
+strongly connected components,5821
+largest strong component,130 nodes

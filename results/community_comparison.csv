@@ -1,0 +1,7 @@
+graph,method,communities,largest,modularity,NMI vs Louvain 1.0,ARI vs Louvain 1.0
+whole network,"Louvain, resolution 1.0",411,340,0.87,1.0,1.0
+whole network,"Louvain, resolution 0.5",395,685,0.866,0.88,0.62
+whole network,Greedy modularity,419,541,0.871,0.853,0.6
+largest component,"Louvain, resolution 1.0",50,277,0.856,1.0,1.0
+largest component,"Louvain, resolution 0.5",26,720,0.846,0.798,0.523
+largest component,Greedy modularity,53,416,0.857,0.78,0.567

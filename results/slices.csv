@@ -1,0 +1,10 @@
+slice,n,accuracy,macro-F1,usable (n ≥ 30)
+all,390,0.762,0.593,yes
+Japanese,387,0.76,0.592,yes
+English / Latin script,3,1.0,1.0,no: too small
+top-level comment,260,0.8,0.642,yes
+reply,130,0.685,0.462,yes
+short (≤ 30 characters),214,0.804,0.505,yes
+long (> 100 characters),23,0.652,0.617,no: too small
+laughter / irony markers,35,0.686,0.276,yes
+negation,84,0.619,0.584,yes

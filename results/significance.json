@@ -1,0 +1,12 @@
+{
+  "best": "Japanese BERT",
+  "runner_up": "TF-IDF + LR",
+  "macro_f1_difference": 0.0204,
+  "bootstrap_95_ci": [
+    -0.0459,
+    0.0858
+  ],
+  "mcnemar_only_best_correct": 27,
+  "mcnemar_only_runner_up_correct": 39,
+  "mcnemar_p": 0.1753
+}

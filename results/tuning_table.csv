@@ -1,0 +1,5 @@
+model,search space,trials,best setting
+TF-IDF + LR,"{""ngram_range"": [[1, 3], [2, 4], [2, 5]], ""C"": [0.5, 1, 2, 4]}",12,"{""ngram_range"": [1, 3], ""C"": 4}"
+RNN (LSTM/GRU),"{""kind"": [""LSTM"", ""GRU""], ""bidirectional"": [false, true], ""emb_dim"": [64, 128], ""units"": [32, 64, 128], ""dropout"": [0.2, 0.3, 0.5], ""lr"": [0.0005, 0.001, 0.002], ""batch_size"": [32, 64]}",8,"{""kind"": ""GRU"", ""bidirectional"": true, ""emb_dim"": 128, ""units"": 32, ""dropout"": 0.5, ""lr"": 0.001, ""batch_size"": 64}"
+Japanese BERT,"{""lr"": [1e-05, 2e-05, 3e-05, 5e-05], ""epochs"": [3, 4, 5], ""batch_size"": [16, 32]}",5,"{""lr"": 3e-05, ""epochs"": 4, ""batch_size"": 32}"
+XLM-RoBERTa,"{""lr"": [1e-05, 2e-05, 3e-05, 5e-05], ""epochs"": [3, 4, 5], ""batch_size"": [16, 32]}",5,"{""lr"": 1e-05, ""epochs"": 5, ""batch_size"": 16}"
